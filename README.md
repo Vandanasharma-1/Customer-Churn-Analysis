@@ -1,10 +1,10 @@
 Telco Customer Churn Analysis & Prediction
-Project Overview
+📌 Project Overview
 This project addresses the critical business challenge of Customer Churn in the telecommunications industry. Using a dataset of over 7,000 customers, I performed an end-to-end data science workflow—from rigorous data cleaning and exploratory data analysis (EDA) to building a high-performance machine learning pipeline.
 
 The goal is to identify "at-risk" customers and understand the underlying reasons for their departure to drive data-backed retention strategies.
 
-Technical Workflow
+🛠️ Technical Workflow
 1. Data Cleaning & Preprocessing
 Handling Inconsistencies: Identified and removed 11 rows where Total Charges were missing and Tenure was 0, as these represented illogical data points.
 
@@ -38,14 +38,14 @@ CatBoost
 
 Optimization: Utilized GridSearchCV to optimize hyperparameters and an Ensemble Voting Classifier to maximize predictive stability.
 
-Business Insights & Recommendations
+📊 Business Insights & Recommendations
 Competitor Threat: Analysis showed that the leading cause of churn for users with Fiber Optic and Unlimited Data plans is competitor offers. The company should consider price matching or value-added services for these segments.
 
 Staff Quality: "Attitude" and "Dissatisfaction" emerged as the second largest drivers of churn. Recommendation: Improve customer service training and recruitment quality.
 
 Segment Targeting: Single customers without dependents are statistically more likely to churn. Current marketing is effective for families but needs adaptation for individual users.
 
-Key Libraries Used
+🚀 Key Libraries Used
 Data Science: Pandas, NumPy, SciPy, Statsmodels
 
 Machine Learning: Scikit-Learn, XGBoost, CatBoost, Imbalanced-Learn (SMOTE)

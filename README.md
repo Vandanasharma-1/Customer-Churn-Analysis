@@ -104,16 +104,7 @@ Models were evaluated using:
 The best performing model was selected for deployment.
 
 
-## Model Performance
 
-| Model | Accuracy |
-|------|------|
-| Logistic Regression | 80% |
-| Decision Tree | 78% |
-| Random Forest | 85% |
-| KNN | 79% |
-| SVM | 83% |
-| XGBoost | 86% |
 
 ---
 

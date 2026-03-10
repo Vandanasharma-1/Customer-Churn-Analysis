@@ -103,7 +103,27 @@ Models were evaluated using:
 
 The best performing model was selected for deployment.
 
+
+## Model Performance
+
+| Model | Accuracy |
+|------|------|
+| Logistic Regression | 80% |
+| Decision Tree | 78% |
+| Random Forest | 85% |
+| KNN | 79% |
+| SVM | 83% |
+| XGBoost | 86% |
+
 ---
+
+## Important Features Influencing Churn
+
+- Contract Type
+- Tenure
+- Monthly Charges
+- Internet Service
+- Payment Method
 
 # 🖥️ Streamlit Web Application
 
@@ -146,7 +166,7 @@ customer-churn-prediction/
 Clone the repository:
 
 
-git clone https://github.com/yourusername/customer-churn-prediction.git
+git clone https://github.com/Vandanasharma-1/Customer-Churn-Analysis
 
 cd customer-churn-prediction
 
@@ -191,6 +211,14 @@ This churn prediction system can help businesses:
 ✔ Reduce revenue loss  
 ✔ Support data-driven decision making  
 
+
+## Business Insights
+
+- Customers with **month-to-month contracts** are more likely to churn.
+- Customers with **higher monthly charges** show higher churn probability.
+- Long-tenure customers are significantly less likely to leave.
+
+These insights can help telecom companies design **better retention strategies**.
 ---
 
 # 👩‍💻 Author
